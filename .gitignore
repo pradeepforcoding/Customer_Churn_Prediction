@@ -1,0 +1,31 @@
+# Node.js
+node_modules/
+dist/
+dist-ssr
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venc/
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+# backend/WA_Fn-UseC_-Telco-Customer-Churn.csv
